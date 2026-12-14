@@ -8,19 +8,19 @@ window.indraSiteConfig = {
   headerActions: {
     'index.html': {
       primary: { label: 'Find your fit', href: 'explore.html', visible: true },
-      secondary: { label: 'Bag', badge: '0', href: 'product.html', ariaLabel: 'Shopping bag', visible: true }
+      secondary: { label: 'Bag', badge: '0', href: 'product.html', ariaLabel: 'Shopping bag', visible: false }
     },
     'explore.html': {
       primary: { label: 'Find your fit', href: '#collection', visible: true },
-      secondary: { label: 'Shop', badge: '↗', href: 'product.html', ariaLabel: 'Featured product', visible: true }
+      secondary: { label: 'Shop', badge: '↗', href: 'product.html', ariaLabel: 'Featured product', visible: false }
     },
     'our-story.html': {
       primary: { label: 'Explore Indra', href: 'explore.html', visible: true },
-      secondary: { label: 'Shop', badge: '↗', href: 'product.html', ariaLabel: 'Featured product', visible: true }
+      secondary: { label: 'Shop', badge: '↗', href: 'product.html', ariaLabel: 'Featured product', visible: false }
     },
     'product.html': {
       primary: { label: 'Explore styles', href: 'explore.html', visible: true },
-      secondary: { label: 'Shop', badge: '↗', href: '#marketplace-links', ariaLabel: 'Shop Indra', visible: true }
+      secondary: { label: 'Shop', badge: '↗', href: '#marketplace-links', ariaLabel: 'Shop Indra', visible: false }
     }
   },
   buttonVisibility: {
