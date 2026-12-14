@@ -188,7 +188,7 @@ document.querySelectorAll('[data-year]').forEach((element) => {
 
 const products = window.indraProducts || [];
 const collectionData = window.indraCollections || [];
-const imageFallback = 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=82';
+const imageFallback = 'Images/Red Dress at the Marble Monument.png';
 
 function handleImageError(image) {
   if (image.dataset.fallback && image.getAttribute('src') !== image.dataset.fallback) {
